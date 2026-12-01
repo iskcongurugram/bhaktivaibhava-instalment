@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhakti-Vaibhava Course '26 — Instalment Payment | ISKCON Gurugram</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #fdf8f0;
+      --bg-card: #ffffff;
+      --saffron-primary: #d96b12;
+      --saffron-dark: #a84805;
+      --saffron-light: #fff3e4;
+      --maroon-deep: #5c1916;
+      --gold-accent: #c8963e;
+      --gold-border: #ead5b7;
+      --text-main: #2b1e16;
+      --text-muted: #6b584c;
+      --success-bg: #edf9f0;
+      --success-border: #b7e4c7;
+      --success-text: #1b6b3a;
+      --error-bg: #fef2f2;
+      --error-border: #fecaca;
+      --error-text: #991b1b;
+      --shadow-card: 0 14px 36px -10px rgba(92, 25, 22, 0.12);
+      --radius-lg: 16px;
+      --radius-md: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-cream);
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(217, 107, 18, 0.06) 0%, transparent 45%),
+        radial-gradient(circle at 85% 90%, rgba(200, 150, 62, 0.08) 0%, transparent 45%);
+      color: var(--text-main);
+      line-height: 1.6;
+      min-height: 100vh;
+      padding-bottom: 3rem;
+    }
+
+    /* Top Decorative Bar */
+    .top-tilak-bar {
+      height: 6px;
+      background: linear-gradient(90deg, var(--maroon-deep), var(--saffron-primary), var(--gold-accent), var(--saffron-primary), var(--maroon-deep));
+    }
+
+    /* Header Section */
+    .hero-header {
+      background: linear-gradient(135deg, #4a1210 0%, #6e2018 55%, #8f3412 100%);
+      color: #fffaf2;
+      padding: 2rem 1.25rem 3.75rem;
+      text-align: center;
+      position: relative;
+      border-bottom: 3px solid var(--gold-accent);
+    }
+
+    .header-inner {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .header-brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+.brand-emblem {
+  width: 68px;
+  height: 68px;
+  border-radius: 14px;
+  background: #fffaf2;
+  border: 2px solid var(--gold-accent);
+  padding: 4px;
+  object-fit: cover;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  flex-shrink: 0;
+}
+
+.prabhupada-portrait {
+  width: 68px;
+  height: 68px;
+  border-radius: 14px;
+  border: 2px solid var(--gold-accent);
+  object-fit: cover;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  flex-shrink: 0;
+}
+
+    .temple-subtitle {
+      font-family: 'Cinzel', serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #f6d594;
+      font-weight: 700;
+    }
+
+    .lotus-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: rgba(255, 248, 232, 0.12);
+      border: 1px solid rgba(246, 213, 148, 0.45);
+      color: #ffe7b8;
+      padding: 0.3rem 0.95rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin: 0.4rem 0 0.75rem;
+    }
+
+    .hero-title {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.45rem, 3.8vw, 2.15rem);
+      font-weight: 800;
+      line-height: 1.22;
+      color: #ffffff;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    }
+
+    .hero-tagline {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.15rem;
+      color: #f9e3bd;
+      margin-top: 0.35rem;
+    }
+
+    /* Main Container */
+    .main-wrapper {
+      max-width: 720px;
+      margin: -2.25rem auto 0;
+      padding: 0 1rem;
+      position: relative;
+      z-index: 5;
+    }
+
+    .portal-card {
+      background: var(--bg-card);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    .card-section {
+      padding: 1.75rem;
+      border-bottom: 1px solid #f2e6d5;
+    }
+
+    .card-section:last-child {
+      border-bottom: none;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .section-step {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--saffron-primary);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--maroon-deep);
+    }
+
+    /* Form Controls */
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.1rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .form-group.full-width {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .req {
+      color: #c81e1e;
+      margin-left: 2px;
+    }
+
+    .opt {
+      color: var(--text-muted);
+      font-weight: 400;
+      font-size: 0.78rem;
+    }
+
+    input[type="text"],
+    input[type="tel"] {
+      width: 100%;
+      padding: 0.72rem 0.9rem;
+      border: 1.5px solid #dfc9ae;
+      border-radius: var(--radius-md);
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--text-main);
+      background: #fffdf9;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: var(--saffron-primary);
+      box-shadow: 0 0 0 3px rgba(217, 107, 18, 0.14);
+      background: #ffffff;
+    }
+
+    /* Phone Lookup Row */
+    .lookup-row {
+      display: flex;
+      gap: 0.6rem;
+    }
+
+    .lookup-row input {
+      flex: 1;
+    }
+
+    .btn-lookup {
+      background: var(--maroon-deep);
+      color: #fffaf2;
+      border: none;
+      border-radius: var(--radius-md);
+      padding: 0 1.15rem;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.2s, transform 0.1s;
+    }
+
+    .btn-lookup:hover {
+      background: #75221e;
+    }
+
+    .btn-lookup:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+    }
+
+    /* Status Banners */
+    .status-banner {
+      margin-top: 0.65rem;
+      padding: 0.65rem 0.9rem;
+      border-radius: var(--radius-md);
+      font-size: 0.85rem;
+      font-weight: 500;
+      display: none;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .status-banner.show {
+      display: flex;
+    }
+
+    .status-loading {
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      color: #9a3412;
+    }
+
+    .status-found {
+      background: var(--success-bg);
+      border: 1px solid var(--success-border);
+      color: var(--success-text);
+    }
+
+    .status-not-found {
+      background: #fefce8;
+      border: 1px solid #fde047;
+      color: #854d0e;
+    }
+
+    .status-error {
+      background: var(--error-bg);
+      border: 1px solid var(--error-border);
+      color: var(--error-text);
+    }
+
+    /* Dynamic Pending Amount Fee Card */
+    .fee-card {
+      background: linear-gradient(135deg, #fff6e8 0%, #ffedd5 100%);
+      border: 1.5px solid #f0c38e;
+      border-radius: 14px;
+      padding: 1.25rem 1.4rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .fee-card.paid-full {
+      background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+      border-color: #6ee7b7;
+    }
+
+    .fee-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+
+    .fee-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 700;
+      color: var(--maroon-deep);
+    }
+
+    .fee-sub {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .fee-amount-box {
+      text-align: right;
+    }
+
+    .fee-amount {
+      font-family: 'Cinzel', serif;
+      font-size: 1.85rem;
+      font-weight: 800;
+      color: var(--saffron-dark);
+      line-height: 1.1;
+    }
+
+    .fee-card.paid-full .fee-amount {
+      color: var(--success-text);
+    }
+
+    /* Payment QR & UPI Box */
+    .payment-methods-box {
+      background: #fffcf7;
+      border: 1px solid var(--gold-border);
+      border-radius: 14px;
+      padding: 1.35rem;
+      margin-bottom: 1.5rem;
+      display: grid;
+      grid-template-columns: 190px 1fr;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .qr-wrapper {
+      text-align: center;
+      background: #ffffff;
+      border: 1px solid #ead5b7;
+      border-radius: 12px;
+      padding: 0.75rem;
+    }
+
+    .qr-wrapper img {
+      width: 100%;
+      max-width: 155px;
+      height: auto;
+      display: block;
+      margin: 0 auto 0.45rem;
+      border-radius: 6px;
+    }
+
+    .qr-caption {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      line-height: 1.35;
+    }
+
+    .upi-details h4 {
+      font-family: 'Cinzel', serif;
+      font-size: 0.98rem;
+      color: var(--maroon-deep);
+      margin-bottom: 0.35rem;
+    }
+
+    .upi-apps-note {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 0.95rem;
+    }
+
+    .copy-field {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #ffffff;
+      border: 1px solid #e2cbb0;
+      border-radius: 9px;
+      padding: 0.55rem 0.75rem;
+      margin-bottom: 0.65rem;
+      gap: 0.5rem;
+    }
+
+    .copy-field:last-child {
+      margin-bottom: 0;
+    }
+
+    .copy-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .copy-type {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .copy-val {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .btn-copy {
+      background: var(--saffron-light);
+      color: var(--saffron-dark);
+      border: 1px solid #f3c694;
+      border-radius: 7px;
+      padding: 0.35rem 0.75rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .btn-copy:hover {
+      background: var(--saffron-primary);
+      color: #ffffff;
+      border-color: var(--saffron-primary);
+    }
+
+    /* File Upload Dropzone */
+    .file-dropzone {
+      border: 2px dashed #d8be9e;
+      border-radius: 12px;
+      padding: 1.25rem;
+      text-align: center;
+      background: #fffdf9;
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+      position: relative;
+    }
+
+    .file-dropzone:hover,
+    .file-dropzone.has-file {
+      border-color: var(--saffron-primary);
+      background: #fff7ec;
+    }
+
+    .file-dropzone input[type="file"] {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      cursor: pointer;
+      width: 100%;
+      height: 100%;
+    }
+
+    .file-icon {
+      font-size: 1.5rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .file-label-main {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--maroon-deep);
+    }
+
+    .file-label-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 0.2rem;
+    }
+
+    /* Submit Button */
+    .btn-submit {
+      width: 100%;
+      padding: 0.95rem 1.5rem;
+      background: linear-gradient(135deg, var(--saffron-primary) 0%, #b84c06 100%);
+      color: #ffffff;
+      border: none;
+      border-radius: 12px;
+      font-family: 'Cinzel', serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      box-shadow: 0 8px 20px -4px rgba(217, 107, 18, 0.45);
+      transition: transform 0.15s, box-shadow 0.15s, opacity 0.15s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+    }
+
+    .btn-submit:hover:not(:disabled) {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 24px -4px rgba(217, 107, 18, 0.55);
+    }
+
+    .btn-submit:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    /* Confirmation Screen */
+    .confirmation-screen {
+      display: none;
+      padding: 2.75rem 1.75rem;
+      text-align: center;
+    }
+
+    .confirmation-screen.show {
+      display: block;
+    }
+
+    .confirm-badge {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: var(--success-bg);
+      border: 2px solid var(--success-border);
+      color: var(--success-text);
+      font-size: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.25rem;
+    }
+
+    .confirm-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.55rem;
+      color: var(--maroon-deep);
+      margin-bottom: 0.5rem;
+    }
+
+    .confirm-text {
+      color: var(--text-muted);
+      max-width: 480px;
+      margin: 0 auto 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    .receipt-box {
+      background: #fffcf7;
+      border: 1px solid var(--gold-border);
+      border-radius: 12px;
+      padding: 1.15rem 1.35rem;
+      max-width: 460px;
+      margin: 0 auto 1.75rem;
+      text-align: left;
+      font-size: 0.88rem;
+    }
+
+    .receipt-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.42rem 0;
+      border-bottom: 1px dashed #ead5b7;
+      gap: 1rem;
+    }
+
+    .receipt-row:last-child {
+      border-bottom: none;
+    }
+
+    .receipt-row span:first-child {
+      color: var(--text-muted);
+    }
+
+    .receipt-row span:last-child {
+      font-weight: 700;
+      color: var(--text-main);
+      text-align: right;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      border: 1.5px solid var(--maroon-deep);
+      color: var(--maroon-deep);
+      padding: 0.65rem 1.35rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      background: var(--maroon-deep);
+      color: #ffffff;
+    }
+
+    .spinner {
+      width: 16px;
+      height: 16px;
+      border: 2.5px solid rgba(255, 255, 255, 0.35);
+      border-top-color: currentColor;
+      border-radius: 50%;
+      animation: spin 0.75s linear infinite;
+      display: inline-block;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .footer-note {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 1.75rem;
+    }
+
+    @media (max-width: 640px) {
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+      .payment-methods-box {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .header-brand-row {
+        justify-content: center;
+        gap: 1.25rem;
+      }
+      .fee-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .fee-amount-box {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-tilak-bar"></div>
+
+  <header class="hero-header">
+    <div class="header-inner">
+      <div class="header-brand-row">
+        <img id="iskconLogo" class="brand-emblem" src="https://via.placeholder.com/140x140/fffaf2/5c1916?text=ISKCON" alt="ISKCON Gurugram Logo" />
+        <div>
+          <div class="temple-subtitle">ISKCON Gurugram • Bhakti-Vaibhava Course — '26</div>
+          <div class="lotus-badge">🪷 Hare Krishna</div>
+        </div>
+        <img id="prabhupadaPortrait" class="prabhupada-portrait" src="https://via.placeholder.com/140x140/fffaf2/5c1916?text=Srila+Prabhupada" alt="His Divine Grace A.C. Bhaktivedanta Swami Prabhupada" />
+      </div>
+
+      <h1 class="hero-title">Bhakti-Vaibhava Course '26 — Instalment Payment</h1>
+      <p class="hero-tagline">A systematic study of Srimad-Bhagavatam (Cantos 1–3) under the guidance of senior Vaishnavas</p>
+    </div>
+  </header>
+
+  <main class="main-wrapper">
+    <div class="portal-card">
+      <!-- FORM CONTAINER -->
+      <form id="instalmentForm" novalidate>
+        <!-- SECTION 1: STUDENT DETAILS -->
+        <div class="card-section">
+          <div class="section-header">
+            <span class="section-step">1</span>
+            <h2 class="section-title">Student Details &amp; Record Lookup</h2>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group full-width">
+              <label for="phoneNumber">Registered Phone Number <span class="req">*</span></label>
+              <div class="lookup-row">
+                <input
+                  type="tel"
+                  id="phoneNumber"
+                  name="phoneNumber"
+                  placeholder="Enter 10-digit WhatsApp / Mobile number"
+                  inputmode="numeric"
+                  autocomplete="tel"
+                  required
+                />
+                <button type="button" id="checkBtn" class="btn-lookup">Check Pending Amount</button>
+              </div>
+              <div id="lookupStatus" class="status-banner" role="status" aria-live="polite"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="fullName">Full Name <span class="req">*</span></label>
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                placeholder="Auto-fills on lookup or enter manually"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="initiateName">Initiate Name <span class="opt">(Optional)</span></label>
+              <input
+                type="text"
+                id="initiateName"
+                name="initiateName"
+                placeholder="e.g., Krishna Das (if initiated)"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 2: PAYMENT & VERIFICATION -->
+        <div class="card-section">
+          <div class="section-header">
+            <span class="section-step">2</span>
+            <h2 class="section-title">Pending Balance &amp; Payment</h2>
+          </div>
+
+          <!-- Dynamic Pending Amount Fee Card -->
+          <div id="feeCard" class="fee-card">
+            <div class="fee-meta">
+              <span class="fee-label" id="feeLabel">Pending Instalment Balance</span>
+              <span class="fee-sub" id="feeSubtext">Enter your registered phone number above to fetch your exact pending amount.</span>
+            </div>
+            <div class="fee-amount-box">
+              <div class="fee-amount" id="pendingAmountDisplay">—</div>
+            </div>
+          </div>
+
+          <!-- QR Code & UPI Payment Instructions -->
+          <div class="payment-methods-box">
+            <div class="qr-wrapper">
+              <img id="paymentQrImg" src="https://via.placeholder.com/300x300/ffffff/2b1e16?text=UPI+QR+CODE" alt="ISKCON Gurugram UPI Payment QR Code" />
+              <div class="qr-caption">Scan using any UPI app<br />(PhonePe, Google Pay, Paytm, BHIM, etc.)</div>
+            </div>
+
+            <div class="upi-details">
+              <h4>Pay via UPI ID / Phone Number</h4>
+              <p class="upi-apps-note">Scan the QR code or transfer your pending instalment balance directly using the official UPI details below:</p>
+
+              <div class="copy-field">
+                <div class="copy-info">
+                  <span class="copy-type">Official UPI ID</span>
+                  <span class="copy-val" id="upiIdText">paytm.s2ss9x1@pty</span>
+                </div>
+                <button type="button" class="btn-copy" data-copy="paytm.s2ss9x1@pty">Copy</button>
+              </div>
+
+              <div class="copy-field">
+                <div class="copy-info">
+                  <span class="copy-type">UPI Mobile Number</span>
+                  <span class="copy-val" id="upiPhoneText">7838146703</span>
+                </div>
+                <button type="button" class="btn-copy" data-copy="7838146703">Copy</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Payment Verification Inputs -->
+          <div class="form-grid">
+            <div class="form-group full-width">
+              <label for="utrNumber">Transaction / UTR Reference Number <span class="req">*</span></label>
+              <input
+                type="text"
+                id="utrNumber"
+                name="utrNumber"
+                placeholder="Enter 12-digit UPI Ref / UTR No. (e.g., 412398765432)"
+                required
+              />
+            </div>
+
+            <div class="form-group full-width">
+              <label for="paymentScreenshot">Upload Payment Screenshot <span class="req">*</span></label>
+              <div class="file-dropzone" id="dropzone">
+                <input
+                  type="file"
+                  id="paymentScreenshot"
+                  accept=".jpg,.jpeg,.png,.pdf,image/jpeg,image/png,application/pdf"
+                  required
+                />
+                <div class="file-icon">📎</div>
+                <div class="file-label-main" id="fileLabelMain">Click or drag &amp; drop payment receipt here</div>
+                <div class="file-label-sub" id="fileLabelSub">Accepted formats: JPG, PNG, PDF • Maximum size: 5 MB</div>
+              </div>
+            </div>
+          </div>
+
+          <div id="submitErrorBanner" class="status-banner status-error" style="margin-top: 1.1rem;" role="alert"></div>
+
+          <div style="margin-top: 1.5rem;">
+            <button type="submit" id="submitBtn" class="btn-submit">
+              <span id="submitBtnText">Submit Instalment Payment</span>
+            </button>
+          </div>
+        </div>
+      </form>
+
+      <!-- CONFIRMATION SCREEN -->
+      <div id="confirmationScreen" class="confirmation-screen">
+        <div class="confirm-badge">✓</div>
+        <h2 class="confirm-title">Hare Krishna! Payment Submitted</h2>
+        <p class="confirm-text">
+          Thank you for submitting your Bhakti-Vaibhava Course '26 instalment payment details. Our accounts &amp; coordination team will verify your receipt shortly.
+        </p>
+
+        <div class="receipt-box">
+          <div class="receipt-row">
+            <span>Student Name</span>
+            <span id="confName">—</span>
+          </div>
+          <div class="receipt-row">
+            <span>Phone Number</span>
+            <span id="confPhone">—</span>
+          </div>
+          <div class="receipt-row">
+            <span>Amount Paid</span>
+            <span id="confAmount">—</span>
+          </div>
+          <div class="receipt-row">
+            <span>UTR / Ref No.</span>
+            <span id="confUtr">—</span>
+          </div>
+        </div>
+
+        <button type="button" class="btn-secondary" onclick="window.location.reload()">Submit Another Payment</button>
+      </div>
+    </div>
+
+    <p class="footer-note">
+      ISKCON Gurugram • For payment or course queries, please contact the Bhakti-Vaibhava Course Coordinators.
+    </p>
+  </main>
+
+  <script>
+    // =========================================================================
+    // CONFIGURATION — Replace placeholders with your actual URLs before deploy
+    // =========================================================================
+    const CONFIG = {
+      APPS_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbyhzFHZXStDzbRKQwxMkNYZR8wxG-kS-zqIMj7MEAdzCO3gCnt5uWZeEda34nIMcMH87Q/exec',
+      LOGO_URL: 'https://i.postimg.cc/T2NfKPRM/iskcon-gurugram-logo.png',
+      PORTRAIT_URL: 'https://i.postimg.cc/qBD4N7kp/srila-prabhupada.png',
+      QR_CODE_URL: 'https://i.postimg.cc/nVSpXLny/qr-code.png',
+      MAX_FILE_BYTES: 5 * 1024 * 1024 // 5 MB
+    };
+
+    // Apply image placeholders
+    document.getElementById('iskconLogo').src = CONFIG.LOGO_URL;
+    document.getElementById('prabhupadaPortrait').src = CONFIG.PORTRAIT_URL;
+    document.getElementById('paymentQrImg').src = CONFIG.QR_CODE_URL;
+
+    // Application State
+    let studentRecord = {
+      found: false,
+      studentId: '',
+      pendingAmount: null
+    };
+    let lookupDebounceTimer = null;
+    let isSubmitting = false;
+
+    // DOM Elements
+    const phoneInput = document.getElementById('phoneNumber');
+    const checkBtn = document.getElementById('checkBtn');
+    const lookupStatus = document.getElementById('lookupStatus');
+    const fullNameInput = document.getElementById('fullName');
+    const initiateNameInput = document.getElementById('initiateName');
+    const feeCard = document.getElementById('feeCard');
+    const feeLabel = document.getElementById('feeLabel');
+    const feeSubtext = document.getElementById('feeSubtext');
+    const pendingAmountDisplay = document.getElementById('pendingAmountDisplay');
+    const fileInput = document.getElementById('paymentScreenshot');
+    const dropzone = document.getElementById('dropzone');
+    const fileLabelMain = document.getElementById('fileLabelMain');
+    const fileLabelSub = document.getElementById('fileLabelSub');
+    const form = document.getElementById('instalmentForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const submitBtnText = document.getElementById('submitBtnText');
+    const submitErrorBanner = document.getElementById('submitErrorBanner');
+
+    // Normalize phone number to last 10 digits for reliable matching
+    function normalizePhone(raw) {
+      const digits = String(raw || '').replace(/\D/g, '');
+      return digits.length > 10 ? digits.slice(-10) : digits;
+    }
+
+    function formatINR(amount) {
+      const num = Number(amount);
+      if (isNaN(num)) return '₹0.00';
+      return '₹' + num.toLocaleString('en-IN', {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+      });
+    }
+
+    function setLookupBanner(type, htmlContent) {
+      lookupStatus.className = 'status-banner show status-' + type;
+      lookupStatus.innerHTML = htmlContent;
+    }
+
+    // Lookup Student Record via Apps Script doGet
+    async function lookupStudent() {
+      const cleanPhone = normalizePhone(phoneInput.value);
+      if (cleanPhone.length < 10) {
+        setLookupBanner('not-found', 'Please enter a valid 10-digit phone number to look up your record.');
+        return;
+      }
+
+      checkBtn.disabled = true;
+      setLookupBanner('loading', '<span class="spinner"></span> Searching Bhakti-Vaibhava student records...');
+
+      try {
+        const url = `${CONFIG.APPS_SCRIPT_URL}?action=lookup&phone=${encodeURIComponent(cleanPhone)}`;
+        const response = await fetch(url);
+        if (!response.ok) throw new Error('Network error while checking student record.');
+        const data = await response.json();
+
+        if (data.status === 'found') {
+          studentRecord = {
+            found: true,
+            studentId: data.studentId || '',
+            pendingAmount: Number(data.pendingAmount) || 0
+          };
+
+          if (data.fullName) fullNameInput.value = data.fullName;
+          if (data.initiateName) initiateNameInput.value = data.initiateName;
+
+          const formattedBalance = formatINR(studentRecord.pendingAmount);
+          pendingAmountDisplay.textContent = formattedBalance;
+
+          if (studentRecord.pendingAmount <= 0) {
+            feeCard.classList.add('paid-full');
+            feeLabel.textContent = 'Course Fee Status';
+            feeSubtext.textContent = `Student ID: ${studentRecord.studentId || 'Verified'} — Already Paid in Full!`;
+            setLookupBanner('found', `✓ Record verified for <strong>${escapeHtml(data.fullName)}</strong>. ₹0.00 pending (Already Paid in Full).`);
+          } else {
+            feeCard.classList.remove('paid-full');
+            feeLabel.textContent = 'Pending Instalment Balance';
+            feeSubtext.textContent = `Student ID: ${studentRecord.studentId || 'Verified'} • Please pay the exact balance shown.`;
+            setLookupBanner('found', `✓ Record found for <strong>${escapeHtml(data.fullName)}</strong>. Details auto-filled below.`);
+          }
+        } else {
+          studentRecord = { found: false, studentId: 'UNLISTED', pendingAmount: null };
+          feeCard.classList.remove('paid-full');
+          feeLabel.textContent = 'Pending Instalment Balance';
+          feeSubtext.textContent = 'No matching phone number found in Student Sheet. You may still enter your details and submit.';
+          pendingAmountDisplay.textContent = 'Not Found';
+          setLookupBanner('not-found', '⚠️ No matching phone number found in Student Sheet. Please verify the number or enter your Full Name manually.');
+        }
+      } catch (err) {
+        setLookupBanner('error', 'Unable to connect to lookup service. Please check your internet connection and try again.');
+      } finally {
+        checkBtn.disabled = false;
+      }
+    }
+
+    // Trigger lookup on button click or automatically once 10 digits are entered
+    checkBtn.addEventListener('click', lookupStudent);
+    phoneInput.addEventListener('input', () => {
+      clearTimeout(lookupDebounceTimer);
+      const digits = normalizePhone(phoneInput.value);
+      if (digits.length === 10) {
+        lookupDebounceTimer = setTimeout(lookupStudent, 500);
+      }
+    });
+
+    // Copy buttons for UPI ID & Mobile Number
+    document.querySelectorAll('.btn-copy').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const textToCopy = btn.getAttribute('data-copy');
+        try {
+          await navigator.clipboard.writeText(textToCopy);
+          const original = btn.textContent;
+          btn.textContent = 'Copied!';
+          setTimeout(() => { btn.textContent = original; }, 1800);
+        } catch {
+          alert('Copied: ' + textToCopy);
+        }
+      });
+    });
+
+    // File validation & UI feedback
+    fileInput.addEventListener('change', () => {
+      const file = fileInput.files[0];
+      if (!file) {
+        dropzone.classList.remove('has-file');
+        fileLabelMain.textContent = 'Click or drag & drop payment receipt here';
+        fileLabelSub.textContent = 'Accepted formats: JPG, PNG, PDF • Maximum size: 5 MB';
+        return;
+      }
+
+      const allowedTypes = ['image/jpeg', 'image/png', 'application/pdf'];
+      if (!allowedTypes.includes(file.type)) {
+        alert('Invalid file type. Please upload a JPG, PNG, or PDF file.');
+        fileInput.value = '';
+        return;
+      }
+
+      if (file.size > CONFIG.MAX_FILE_BYTES) {
+        alert('File exceeds 5 MB limit. Please upload a smaller screenshot or PDF.');
+        fileInput.value = '';
+        return;
+      }
+
+      dropzone.classList.add('has-file');
+      fileLabelMain.textContent = `Selected: ${file.name}`;
+      fileLabelSub.textContent = `${(file.size / (1024 * 1024)).toFixed(2)} MB • Ready to upload`;
+    });
+
+    // Convert File to Base64
+    function fileToBase64(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => {
+          const base64String = reader.result.split(',')[1];
+          resolve(base64String);
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // Form Submission via Apps Script doPost
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (isSubmitting) return;
+
+      submitErrorBanner.classList.remove('show');
+
+      const phone = normalizePhone(phoneInput.value);
+      const fullName = fullNameInput.value.trim();
+      const initiateName = initiateNameInput.value.trim();
+      const utrNumber = document.getElementById('utrNumber').value.trim();
+      const file = fileInput.files[0];
+
+      if (phone.length < 10) {
+        showSubmitError('Please enter a valid 10-digit Phone Number.');
+        phoneInput.focus();
+        return;
+      }
+      if (!fullName) {
+        showSubmitError('Please enter your Full Name.');
+        fullNameInput.focus();
+        return;
+      }
+      if (!utrNumber) {
+        showSubmitError('Please enter the Transaction / UTR Reference Number.');
+        document.getElementById('utrNumber').focus();
+        return;
+      }
+      if (!file) {
+        showSubmitError('Please upload your payment screenshot (JPG, PNG, or PDF, max 5MB).');
+        return;
+      }
+
+      isSubmitting = true;
+      submitBtn.disabled = true;
+      submitBtnText.innerHTML = '<span class="spinner"></span> Uploading Screenshot &amp; Saving...';
+
+      try {
+        const fileBase64 = await fileToBase64(file);
+        const amountPaidValue = studentRecord.pendingAmount !== null
+          ? studentRecord.pendingAmount
+          : 'Manual / Unverified';
+
+        const payload = {
+		  action: 'instalment_payment',
+          studentId: studentRecord.studentId || 'N/A',
+          fullName: fullName,
+          initiateName: initiateName,
+          phoneNumber: phone,
+          amountPaid: amountPaidValue,
+          utrNumber: utrNumber,
+          fileName: file.name,
+          mimeType: file.type,
+          fileData: fileBase64
+        };
+
+        // Use text/plain to avoid CORS preflight issues with Google Apps Script
+        const response = await fetch(CONFIG.APPS_SCRIPT_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        });
+
+        const result = await response.json();
+        if (result.status !== 'success') {
+          throw new Error(result.message || 'Submission failed on the server.');
+        }
+
+        // Populate & show confirmation screen
+        document.getElementById('confName').textContent = initiateName
+          ? `${fullName} (${initiateName})`
+          : fullName;
+        document.getElementById('confPhone').textContent = phone;
+        document.getElementById('confAmount').textContent = typeof amountPaidValue === 'number'
+          ? formatINR(amountPaidValue)
+          : amountPaidValue;
+        document.getElementById('confUtr').textContent = utrNumber;
+
+        form.style.display = 'none';
+        document.getElementById('confirmationScreen').classList.add('show');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } catch (err) {
+        showSubmitError(err.message || 'An error occurred while submitting your payment. Please try again.');
+        isSubmitting = false;
+        submitBtn.disabled = false;
+        submitBtnText.textContent = 'Submit Instalment Payment';
+      }
+    });
+
+    function showSubmitError(msg) {
+      submitErrorBanner.textContent = '⚠️ ' + msg;
+      submitErrorBanner.classList.add('show');
+    }
+  </script>
+</body>
+</html>
